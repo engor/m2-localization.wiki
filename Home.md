@@ -1,0 +1,32 @@
+Example file with translations:
+```
+{
+    "langs":["ru","en"],
+    "default":"en",
+    "ru":{
+        "app-title":"Пример локализации",
+        "button-remove":"Удалить",
+        "button-close":"Закрыть",
+        "hello-world":"Привет, мир!",
+        "switch-lang":"Переключить язык",
+        "hint":"Нажмите Enter чтобы переключить язык"
+    },
+    "en":{
+        "app-title":"Localization demo",
+        "button-remove":"Remove",
+        "button-close":"Close",
+        "hello-world":"Hello world!",
+        "switch-lang":"Switch lang",
+        "hint":"Press Enter to switch lang"
+    }
+}
+```
+
+Usage in code:
+```
+_value=LocString( "hint" )
+Print LocString( "hello-world" )
+```
+
+For more complex examples look at `demo-mojox` and `demo-plaintext`.
+
