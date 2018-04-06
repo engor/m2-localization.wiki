@@ -1,3 +1,6 @@
+Searching for localization stuff with **on-the-fly** support?  
+This is what you need!
+
 Example file with translations:
 ```
 {
