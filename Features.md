@@ -7,7 +7,7 @@
   * Binding of functions (lambdas, for example);
   * Special LocString type that looks like a plain text but keep binding;
   * Use of LangChanged event.
-* Supported a few popular formats like JSON and CSV; and you can add your own loaders;
+* Supported a few popular formats like JSON and CSV (soon); and you can add your own loaders;
 * It is lightweight.
 
 
