@@ -11,4 +11,4 @@
 * It is lightweight.
 
 
-See `demos` to see how it works.
+Look at `demos` to see how it works.
